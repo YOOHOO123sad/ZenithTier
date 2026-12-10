@@ -1,0 +1,22 @@
+{
+  "key.zenith-tier-mod.toggle_tier_display": "Toggle Tier Display",
+  "key.zenith-tier-mod.open_settings": "Open Zenith Tier Settings",
+  "key.categories.zenith-tier-mod": "Zenith Tier Mod",
+  "message.zenith-tier-mod.tier_display_on": "Tier display: ON",
+  "message.zenith-tier-mod.tier_display_off": "Tier display: OFF",
+  "screen.zenith-tier-mod.title": "Zenith Tier Settings",
+  "screen.zenith-tier-mod.setting": "%s: %s",
+  "screen.zenith-tier-mod.enabled": "Enabled",
+  "screen.zenith-tier-mod.nametag": "Show in Nametag",
+  "screen.zenith-tier-mod.player_list": "Show in Player List",
+  "screen.zenith-tier-mod.chat": "Show in Chat",
+  "screen.zenith-tier-mod.selected_mode": "Displayed Tier: %s",
+  "screen.zenith-tier-mod.own_tier_hud": "Show Own Tier HUD",
+  "screen.zenith-tier-mod.disable_on_conflict": "Disable on Conflict",
+  "message.zenith-tier-mod.conflict": "ZenithTier: detected conflicting mod(s): %s. Disable one to avoid duplicate tiers.",
+  "hud.zenith-tier-mod.conflict": "Conflict: %s",
+  "screen.zenith-tier-mod.on": "ON",
+  "screen.zenith-tier-mod.off": "OFF",
+  "modmenu.discord": "Discord",
+  "modmenu.website": "ZenithTier"
+}

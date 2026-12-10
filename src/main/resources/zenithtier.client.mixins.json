@@ -1,0 +1,14 @@
+{
+    "required": true,
+    "package": "com.camper.zenithtier.client.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": [
+        "ChatComponentMixin",
+        "PlayerTabOverlayMixin",
+        "EntityRendererNameTagMixin",
+        "TextDisplaySplitTagMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 0
+    }
+}

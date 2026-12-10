@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "zenith-tier-mod",
+  "version": "${version}",
+  "name": "ZenithTierTag",
+  "description": "Zenith Tier client-side nametag mod",
+  "authors": [
+    "CAMPER"
+  ],
+  "contact": {},
+  "license": "CC0-1.0",
+  "icon": "assets/zenith-tier-mod/icon.png",
+
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/UTDJjQzRJx",
+        "modmenu.website": "https://rank.zefyrinus.xyz/"
+      }
+    }
+  },
+
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "com.camper.zenithtier.ZenithTierMod"
+    ],
+    "client": [
+      "com.camper.zenithtier.client.ZenithTierModClient"
+    ],
+    "modmenu": [
+      "com.camper.zenithtier.client.ZenithTierModMenu"
+    ]
+  },
+
+  "mixins": [
+    {
+      "config": "zenithtier.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

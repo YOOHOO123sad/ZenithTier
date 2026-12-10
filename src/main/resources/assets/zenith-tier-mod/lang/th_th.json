@@ -1,0 +1,22 @@
+{
+  "key.zenith-tier-mod.toggle_tier_display": "สลับการแสดง Tier",
+  "key.zenith-tier-mod.open_settings": "เปิดการตั้งค่า Zenith Tier",
+  "key.categories.zenith-tier-mod": "โมด Zenith Tier",
+  "message.zenith-tier-mod.tier_display_on": "การแสดง Tier: เปิด",
+  "message.zenith-tier-mod.tier_display_off": "การแสดง Tier: ปิด",
+  "screen.zenith-tier-mod.title": "ตั้งค่า Zenith Tier",
+  "screen.zenith-tier-mod.setting": "%s: %s",
+  "screen.zenith-tier-mod.enabled": "เปิดใช้งาน",
+  "screen.zenith-tier-mod.nametag": "แสดงในป้ายชื่อ",
+  "screen.zenith-tier-mod.player_list": "แสดงในรายชื่อผู้เล่น",
+  "screen.zenith-tier-mod.chat": "แสดงในแชท",
+  "screen.zenith-tier-mod.selected_mode": "Tier ที่แสดง: %s",
+  "screen.zenith-tier-mod.own_tier_hud": "แสดง HUD Tier ของตัวเอง",
+  "screen.zenith-tier-mod.disable_on_conflict": "ปิดการทำงานเมื่อชนโมดอื่น",
+  "message.zenith-tier-mod.conflict": "ZenithTier: พบโมดที่อาจชนกัน: %s ปิดใช้งานหนึ่งโมดเพื่อหลีกเลี่ยงการแสดงซ้ำ",
+  "hud.zenith-tier-mod.conflict": "ชนโมด: %s",
+  "screen.zenith-tier-mod.on": "เปิด",
+  "screen.zenith-tier-mod.off": "ปิด",
+  "modmenu.discord": "Discord",
+  "modmenu.website": "ZenithTier"
+}
